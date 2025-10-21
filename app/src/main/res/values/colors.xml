@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Colors -->
+    <color name="primary">#FF6200EE</color>
+    <color name="primary_dark">#FF3700B3</color>
+    <color name="accent">#FF03DAC5</color>
+
+    <!-- Calculator Colors -->
+    <color name="background">#1E1E1E</color>
+    <color name="display_background">#2D2D2D</color>
+    <color name="display_text">#FFFFFF</color>
+
+    <color name="number_button">#3E3E3E</color>
+    <color name="number_text">#FFFFFF</color>
+
+    <color name="operator_button">#FF9500</color>
+    <color name="operator_text">#FFFFFF</color>
+
+    <color name="equals_button">#34C759</color>
+</resources>

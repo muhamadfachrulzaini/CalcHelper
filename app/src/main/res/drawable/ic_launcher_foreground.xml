@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="10.8"
+        android:translateY="10.8">
+        <!-- Calculator icon -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M20,6h68c2.2,0 4,1.8 4,4v78c0,2.2 -1.8,4 -4,4h-68c-2.2,0 -4,-1.8 -4,-4v-78c0,-2.2 1.8,-4 4,-4z"/>
+        <path
+            android:fillColor="#FF9500"
+            android:pathData="M24,14h60v20h-60z"/>
+        <path
+            android:fillColor="#3E3E3E"
+            android:pathData="M24,42h12v12h-12zM42,42h12v12h-12zM60,42h12v12h-12zM78,42h6v12h-6z"/>
+        <path
+            android:fillColor="#3E3E3E"
+            android:pathData="M24,58h12v12h-12zM42,58h12v12h-12zM60,58h12v12h-12zM78,58h6v12h-6z"/>
+        <path
+            android:fillColor="#3E3E3E"
+            android:pathData="M24,74h12v12h-12zM42,74h12v12h-12zM60,74h12v12h-12z"/>
+        <path
+            android:fillColor="#34C759"
+            android:pathData="M78,74h6v12h-6z"/>
+    </group>
+</vector>
